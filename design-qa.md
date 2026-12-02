@@ -139,3 +139,49 @@ final result: passed
 Compared the selected centered stationery mockup with .local/hero-tutorial-notes.png. The cream canvas, lavender wash, one-line serif name, role, intro, and About action stay centered. The hanging and taped notes use the approved tutorial joke, with matching alternative text. On phones the notes sit together below the introduction. Verified both notes are readable, there is no horizontal overflow at phone width, and More about me opens About.
 
 final result: passed
+
+## Brighter homepage hero
+
+The visual source is the supplied 1535 × 692 Appinventiv screenshot. The second attachment shows the previous portfolio. Compared the screenshots with the homepage at `.local/hero-impact-desktop.png` (1535 × 692) and reviewed the responsive layout at `.local/hero-impact-mobile.png` (390 × 844). Both captures show the top of the page at device pixel ratio 1.
+
+The full desktop view carries over the black canvas, staggered bold headline, white work action, cobalt navigation action, and clusters of bright imagery with black space between them. The focused copy check confirmed that the portfolio name, headline, introduction, and action are distinct at each size. DM Sans provides the display and body hierarchy. The original copy and case-study assets provide portfolio context. Four generated decorative crops in `src/assets/hero-*.jpg` show anonymous design-process vignettes. The built-in image brief called for close-up photographs in orange, cobalt, lavender, and mint with hard window light, tactile paper, generic wireframes, and unbranded devices.
+
+The first desktop capture showed notes crowding the name and work button. Their positions were adjusted and checked again. The first mobile capture left “tools” alone on a line and clipped the research note. The new wrap keeps “complex tools” together, and the tighter mobile header keeps the Contact link within the viewport. Browser checks found no horizontal overflow at 390px or 320px.
+
+Verified four image decodes, motion pause and resume, the Selected work jump, the case-study carousel and destination, and the reduced-motion state in Chrome. The only console resource error was the existing missing favicon. The production build and all four Sites tests passed.
+
+final result: passed
+
+## Case-study reading modes and comparisons
+
+The existing portfolio supplies the DM Sans typography and the wide-cover editorial layout. The [Aceternity Compare Slider](https://ui.aceternity.com/interactions/compare-slider) provides the interaction reference for the draggable split and bending divider. The comparison images come from the original Organisation and Intent work.
+
+Reviewed the cover, headline hierarchy, theme selector, fact strip, split preview, contents, and reading widths at 1440 × 900 and 390 × 844 in Chrome. Captures are saved as `.local/case-org-light.png`, `.local/case-org-dark.png`, `.local/case-org-slider.png`, and `.local/case-intent-phone-slider.png` at device pixel ratio 1. The first narrow-screen test found overflow in More Projects at 320px. Flexible columns resolved it and the repeat viewport test passed.
+
+Verified saved light and dark choices across routes, mouse and touch dragging, arrow keys and range endpoints, reduced motion, original screenshot sources, the mobile contents disclosure, desktop section highlighting, and reading progress. The production build and all four Sites tests passed. Chrome reported the existing missing favicon.
+
+final result: passed
+
+## Image-led case-study opening
+
+The updated opening uses the Organisation thumbnail supplied in the conversation. The [Dharmesh Nayak reference](https://dharmeshnayak.com/projects/meals-under-your-budget) informs the flow from project imagery and facts into the narrative. Intent opens with its original cover.
+
+At 1280 × 720 and 390 × 844 the banner, title, and summary fit in the opening view in both themes. The Organisation crop retains both laptops on desktop and mobile. The desktop title measures 42px and the mobile title 32px. Chrome confirmed both banners, the shared homepage artwork, theme persistence, comparison controls, and no horizontal overflow at 320px. The production build and all four Sites tests passed.
+
+final result: passed
+
+## Opening comparison
+
+The supplied Organisation slider screenshot informs the opening interaction. In both projects, the compact project banner and introduction lead into a side-by-side comparison of the original screens. The entire comparison image is visible before the narrative at 1280 × 720 and 390 × 844.
+
+Chrome verified that the two-second preview plays once and settles at the centre. Keyboard or touch input takes control, the comparison stays where the reader leaves it, and reduced motion starts at the static split. The story and return links work, and 320px has no horizontal overflow. The production build and all four Sites tests passed.
+
+final result: passed
+
+## Clean openings and Pinnasys case study
+
+Used the supplied Pinnasys HTML as reference for the single-column opening, project facts, structured UX audit, and design-measurement section. Kept the original Organisation and Intent comparisons immediately after the opener, with a direct link. Pinnasys uses the supplied desktop screenshots and 13 narrative sections.
+
+Reviewed all three openings in Chrome at 1280 × 800, 390 × 844, and 320 × 700. Verified the third carousel entry, both directions of carousel navigation, the third project route, 19 Pinnasys assets, the contents links, theme persistence, and the Organisation comparison reveal and keyboard control. The production build and all four Sites tests passed. Chrome reported the existing missing favicon.
+
+final result: passed

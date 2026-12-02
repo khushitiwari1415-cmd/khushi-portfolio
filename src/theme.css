@@ -1,30 +1,42 @@
-:root {
-  color-scheme: light;
-  --page: #faf7f1;
-  --surface: #fffdf8;
-  --work-surface: #fff;
-  --ink: #292432;
-  --muted: #62586b;
-  --accent: #634784;
-  --accent-soft: #ebe1f5;
-  --accent-hover: #e2d4ef;
-  --line: #dcd2e3;
-  --grid-dot: #63478432;
-  --footer-surface: #f2ebf3;
-  --shadow: #29243226;
+﻿:root {
+  color-scheme: dark;
+  --black: #050811;
+  --navy: #101d3d;
+  --deep-blue: #192f66;
+  --blue: #254bb3;
+  --blue-hover: #315acb;
+  --ivory: #fff8ef;
+  --amber: #ffc044;
 
-  /* The photographic showcase uses the same plum tones in both themes. */
-  --scene-base: #2d2437;
-  --scene-wash: #2d243747;
-  --scene-glass: #241c2ec2;
-  --scene-tile: #f3e9ff1f;
-  --scene-line: #f3e9ff28;
-  --scene-ink: #fffafc;
-  --scene-muted: #e7dcef;
-  --scene-hover: #58466a;
-  --scene-action: #ebe1f5;
-  --scene-action-hover: #e2d4ef;
-  --scene-action-ink: #352742;
+  --page: var(--black);
+  --surface: #10182a;
+  --work-surface: var(--surface);
+  --ink: var(--ivory);
+  --muted: #bdc9e3;
+  --accent: var(--amber);
+  --accent-soft: var(--navy);
+  --accent-hover: var(--deep-blue);
+  --line: #405586;
+  --grid-dot: #ffc04438;
+  --footer-surface: #0a1222;
+  --shadow: #05081199;
+
+  --photo-glass: #191715b0;
+  --photo-tile: #fff8ef22;
+  --photo-line: #fff8ef30;
+
+  --scene-base: var(--navy);
+  --scene-wash: #143c9755;
+  --scene-glass: #0b152ed6;
+  --scene-tile: #b3caff19;
+  --scene-line: #c0d3ff55;
+  --scene-ink: var(--ink);
+  --scene-muted: var(--muted);
+  --scene-hover: var(--accent-hover);
+  --scene-action: var(--blue);
+  --scene-action-hover: var(--blue-hover);
+  --scene-action-ink: var(--ivory);
+  --error: #ff9d88;
 
   --font-body: 'DM Sans', Arial, sans-serif;
   --font-editorial: 'Instrument Serif', Georgia, serif;
@@ -37,38 +49,4 @@
   --radius-panel: 20px;
   --radius-tile: 14px;
   --radius-pill: 999px;
-}
-
-:root[data-theme='dark'] {
-  color-scheme: dark;
-  --page: #211b2a;
-  --surface: #2b2335;
-  --work-surface: var(--surface);
-  --ink: #f5eef7;
-  --muted: #cbbdd4;
-  --accent: #d7bbf2;
-  --accent-soft: #463451;
-  --accent-hover: #554063;
-  --line: #54475e;
-  --grid-dot: #d7bbf240;
-  --footer-surface: #2b2335;
-  --shadow: #0f0a1799;
-}
-
-footer.letter-footer {
-  background: var(--footer-surface);
-  color: var(--ink);
-}
-
-.letter-footer .letter-colophon,
-.letter-footer .letter-private {
-  color: var(--muted);
-}
-
-.letter-intro .letter-secondary {
-  color: var(--ink);
-}
-
-.letter-footer dialog {
-  color-scheme: light;
 }

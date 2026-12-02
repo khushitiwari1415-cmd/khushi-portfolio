@@ -1,6 +1,6 @@
 /* Editorial display type, with DM Sans for reading and controls. */
-:is(.hero, .profile-page, .study-hero) h1,
-:is(.work-heading, .notes-heading, .letter-intro, .profile-page, .study-section, .study-more) h2 {
+:is(.hero, .profile-page) h1,
+:is(.work-heading, .notes-heading, .letter-intro, .profile-page) h2 {
   font-family: var(--font-editorial);
   font-weight: 400;
   letter-spacing: -.035em;
@@ -22,13 +22,8 @@
 }
 
 .letter-intro h2,
-.profile-page :is(.about-work, .about-away, .resume-work) h2,
-.study-hero h1 {
+.profile-page :is(.about-work, .about-away, .resume-work) h2 {
   font-size: var(--type-subsection);
-}
-
-.study-section h2 {
-  font-size: clamp(28px, 3vw, 42px);
 }
 
 .hero-role,
@@ -42,8 +37,6 @@
 .work-heading > p,
 .notes-heading > p,
 .letter-invitation > p,
-.study-hero > p,
-.study-section :is(p, li),
 .profile-page :is(.about-story, .about-projects, .about-away, .resume-project) p,
 .profile-page p.contact-intro {
   font-size: var(--type-body);
@@ -70,7 +63,7 @@ footer.letter-footer {
   }
 
   .hero h1 {
-    font-size: clamp(43px, 13vw, 84px);
+    font-size: clamp(58px, 19vw, 96px);
   }
 }
 

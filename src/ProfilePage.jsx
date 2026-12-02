@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
 import { SiteHeader } from './SiteHeader.jsx';
 import { caseStudies } from './case-studies.js';
+import { linkedInUrl } from './profile-links.js';
 import envelope from './assets/letter-envelope.png';
 
 const email = 'khushitiwari1415@gmail.com';
 const introduction = 'mailto:' + email + '?subject=' + encodeURIComponent('Hello Khushi');
 const contactLinks = [
-  ['LinkedIn', 'https://www.linkedin.com/in/khushitiwari1415/'],
+  ['LinkedIn', linkedInUrl],
   ['Notion portfolio', 'https://rocky-squid-b1f.notion.site/khushi-tiwari'],
 ];
 
@@ -56,7 +57,7 @@ function Resume() {
     </div>
     <section className="resume-work" aria-labelledby="project-experience">
       <h2 id="project-experience">Selected project experience</h2>
-      {Object.entries(caseStudies).map(([slug, study]) => <article className="resume-project" key={slug}>
+      {Object.entries(caseStudies).filter(([, study]) => study.facts.Role).map(([slug, study]) => <article className="resume-project" key={slug}>
         <div>
           <h3><a href={'/work/' + slug}>{study.name} <span aria-hidden="true">↗</span></a></h3>
           <p>{study.intro}</p>
